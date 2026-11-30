@@ -1,2 +1,15 @@
-/node_modules
-FrontEndNazarioFull/.angular/cache/
+# Dependencias (en cualquier carpeta)
+node_modules/
+npm-debug.log
+
+# Variables de entorno con credenciales
+.env
+
+# Angular: compilados, caché y cobertura de pruebas
+dist/
+.angular/
+coverage/
+
+# Sistema
+.DS_Store
+Thumbs.db
