@@ -2,6 +2,7 @@ import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Form } from '@angular/forms';
 import { Observable } from 'rxjs';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
@@ -12,7 +13,7 @@ export class PeticionService {
   requestOptions:any = {}
 
 
-  urlHost:string = "http://localhost:3000"
+  urlHost:string = environment.apiUrl
 
   Post(url:string,payload:any) {
     let promise = new Promise((resolve, reject) => {
