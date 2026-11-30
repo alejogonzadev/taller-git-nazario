@@ -13,6 +13,7 @@ import { ActivarComponent } from './componentes/activar/activar.component';
 import { DetalladoComponent } from './componentes/detallado/detallado.component';
 import { SolicitarcodigoComponent } from './componentes/solicitarcodigo/solicitarcodigo.component';
 import { RecuperarpassComponent } from './componentes/recuperarpass/recuperarpass.component';
+import { NoencontradoComponent } from './componentes/noencontrado/noencontrado.component';
 
 export const routes: Routes = [
     {path: "home",component:HomeComponent, pathMatch: "full"},
@@ -30,4 +31,6 @@ export const routes: Routes = [
     {path: "usuarios", component: UsuariosComponent, pathMatch: "full"},
     {path: "productos", component: ProductosComponent, pathMatch: "full"},
     {path: "servicios", component: ServiciosComponent, pathMatch: "full"},
+    {path: "servicios", component: ServiciosComponent, pathMatch: "full"},
+    {path: "**", component: NoencontradoComponent},
 ];
