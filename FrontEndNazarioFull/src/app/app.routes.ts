@@ -18,7 +18,7 @@ import { NoencontradoComponent } from './componentes/noencontrado/noencontrado.c
 export const routes: Routes = [
     {path: "home",component:HomeComponent, pathMatch: "full"},
     {path: "detallado/:_id",component:DetalladoComponent, pathMatch: "full"},
-    {path: "",component:HomeComponent, pathMatch: "full"},
+    {path: "", redirectTo: "home", pathMatch: "full"},
     {path: "vehiculos", component:VehiculosComponent, pathMatch: "full"},
     {path: "ubicacion", component: UbicacionComponent, pathMatch: "full"},
     {path: "contacto", component: ContactoComponent, pathMatch: "full"},
